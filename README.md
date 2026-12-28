@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Anand Kumar Jha 👋
 
-<!--
-**theanandjha/theanandjha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Linux System Administrator | IT Infrastructure | Networking | Aspiring DevOps Engineer
 
-Here are some ideas to get you started:
+I'm an MCA graduate passionate about Linux System Administration, Server Management, Networking, and IT Infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building, configuring, and troubleshooting real-world server environments through hands-on projects and practical learning.
+
+### 🛠️ Technical Skills
+
+- **Operating Systems:** Linux, Rocky Linux
+- **Server Administration:** Apache, Nginx, SSH
+- **Networking:** TCP/IP, DNS, Firewall
+- **Database:** PostgreSQL, MariaDB
+- **Load Balancing:** HAProxy
+- **Mail Services:** Postfix, Dovecot, Roundcube
+- **Virtualization:** KVM
+- **Tools:** Git, Bash
+
+### 🚀 Hands-on Projects
+
+- Linux Server Administration
+- Mail Server Setup using Postfix and Dovecot
+- HAProxy Load Balancing
+- PostgreSQL Database Administration and Replication
+- Nginx and Apache Web Server Configuration
+- SSH Hardening and Server Security
+- NFS and Samba File Sharing
+- KVM Virtualization
+
+### 📚 Currently Learning
+
+- Docker
+- DevOps
+- Cloud Computing
+- Automation with Bash
+
+### 🎓 Education
+
+- Master of Computer Applications (MCA)
+- Bachelor of Computer Applications (BCA)
+
+### 🤝 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/theanandjha/
+- **Email:** anandkumarj671@gmail.com
+
+---
+
+⭐ *Always Learning. Always Building.*
